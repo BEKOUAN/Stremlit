@@ -1,0 +1,76 @@
+GitHub
+------
+GitHub est un service d'hébergement de dépôts Git basé sur le web. En termes simples, il s'agit d'un outil qui permet la collaboration en hébergeant des dépôts Git partagés auxquels les équipes de développeurs peuvent tous contribuer. Bien que GitHub utilise Git, les fonctionnalités qu'il propose sont entièrement différentes de Git. En résumé, Git est un système de contrôle de version, tandis que GitHub est une plateforme en ligne permettant d'héberger et de partager du code, des fichiers texte et des formats de fichiers plus complexes.
+
+GitHub est un excellent moyen de stocker votre code dans un endroit sûr et distant (au cas où quelque chose arriverait à votre machine locale). C'est un moyen fantastique de collaborer avec d'autres développeurs, à la fois en privé et en public.
+
+De nombreux grands projets open source sont hébergés sur GitHub, ce qui rend très facile l'examen du code partagé à la fois sur GitHub et sur les machines locales.
+
+Dans les prochains chapitres, nous apprendrons à déplacer du code de notre dépôt local vers un dépôt distant sur GitHub à l'aide de la commande push, ainsi qu'à récupérer du code d'un dépôt distant sur GitHub à l'aide de la commande pull.
+
+Nous découvrirons également des concepts spécifiques à GitHub tels que le forking et les pull requests.
+
+Vous voulez avoir une idée de la popularité de GitHub au sein de la communauté des développeurs ? Voici quelques projets dont vous avez peut-être entendu parler et qui y sont hébergés :
+
+    - Angular
+    - React
+    - Ruby on Rails
+    - Twitter Bootstrap
+    - Node.js
+    - JQuery
+    - Homebrew
+	
+
+Démarrer avec GitHub
+--------------------
+Si vous n'avez pas encore de compte sur GitHub, rendez-vous sur github.com et créez un compte. L'inscription est facile !
+Veillez à utiliser l'adresse électronique qui figure dans votre .gitconfig lorsque vous vous inscrivez sur GitHub.
+Si vous préférez vous inscrire avec une autre adresse électronique, modifiez votre .gitconfig en conséquence. Vous rencontrerez quelques problèmes mineurs s'il y a une différence entre l'adresse électronique dans votre profil GitHub et l'adresse électronique dans votre .gitconfig.
+
+Après avoir créé le dépôt, GitHub vous donnera quelques instructions pour commencer. Ces instructions devraient ressembler à ceci (l'url vers la fin dépendra de votre nom d'utilisateur GitHub)
+
+Création d'un dépôt distant
+----------------------------
+Une fois que vous avez un compte GitHub, rendez-vous sur https://github.com/new et créez un dépôt. Dans cet exemple, nous allons créer un dépôt appelé first repo. Ne vous préoccupez pas de la description ou de cocher la case pour initialiser le dépôt avec README.
+
+Pousser le code vers GitHub
+---------------------------
+Après avoir créé un dépôt dans GitHub, nous devons ajouter notre code local (après les commits) au dépôt distant. C'est très simple. Tout d'abord, nous devons attacher l'adresse du dépôt GitHub à notre projet local, simplement en exécutant git remote add origin YOUR_REPO_URL.
+	git remote add origin https://github.com/BEKOUAN/data_science.git
+
+Maintenant, après avoir fourni l'URL distante au dépôt local pour emmener les fichiers locaux vers l'hôte distant, nous devons exécuter cette commande git push origin master.
+git push origin master
+
+
+1- Fork
+-------
+Maintenant que nous savons comment pousser du code sur GitHub, explorons l'une des fonctionnalités importantes de GitHub : forking.
+
+Lorsque vous collaborez avec d'autres personnes, vous ne pouvez pas pousser directement vers le dépôt original (Imaginez que vous puissiez jouer avec l'un des plus grands projets et dépôts open source au monde... ce serait fou).
+
+La chose logique à faire est donc de faire une copie du dépôt distant de quelqu'un d'autre et de s'assurer qu'il est sous notre nom d'utilisateur afin que nous puissions y pousser du code. Cela garantit que nos expériences avec le dépôt n'affectent pas la version originale.
+
+Pour pratiquer le forking, allez sur n'importe quel dépôt sur github et en haut à droite, vous verrez un bouton avec le texte Fork. Cliquez sur ce bouton et vous aurez une copie du dépôt à votre nom!
+
+N'oubliez pas que le "forking" est strictement une fonctionnalité de GitHub et qu'il n'est en aucun cas lié à Git. Il s'agit simplement d'un moyen de faire votre propre copie d'un dépôt sur votre compte où vous avez la permission de pousser votre code vers GitHub.	
+
+
+2- Cloner
+---------
+Une fois que vous avez appliqué le "forking" sur le dépôt, vous devez le sélectionner (le dépôt distant que vous venez de créer) et télécharger le code sur votre ordinateur local (c'est-à-dire créer un dépôt local). Au lieu de créer un dossier et de passer par tout le processus git init et d'ajouter un dépôt distant, vous pouvez utiliser la commande git clone, qui accepte un lien vers le dépôt et le télécharge dans un dossier (avec tout ce qui est déjà configuré !).
+
+Pour ce faire, cliquez sur le bouton clone et cela nous fournira l'URL du dépôt distant. Il suffit ensuite de copier l'URL. Dans le terminal, lancez git clone THE_COPYED_ADDRESS.
+
+
+3- Demande d'extraction
+-----------------------
+Maintenant, disons que vous collaborez avec une organisation sur GitHub (d'où vous avez extrait le dépôt) et que vous souhaitez fusionner vos modifications avec le dépôt original que vous avez extrait (rappelez-vous que vous ne pouvez pas simplement pousser vers lui, parce que vous n'avez pas la permission de le faire). Vous pouvez émettre une demande d'extraction et la personne qui peut accorder la permission peut soit la fusionner soit la rejeter.
+
+Pour ce faire, cliquez sur "New pull request" et ensuite sur "Create pull request". Vous devriez alors être en mesure d'aller dans le dépôt original et de voir votre demande d'extraction ou "PR".
+
+La demande d'extraction est une demande d'autorisation de la personne qui peut accorder la permission de la fusionner ou de la rejeter.
+
+
+4- Immersion Git
+----------------
+Il s'agit d'une visite guidée des principes fondamentaux de Git, inspirée par le principe selon lequel savoir une chose, c'est la faire.
